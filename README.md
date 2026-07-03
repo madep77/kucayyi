@@ -1,1 +1,5 @@
 # kucayyi
+..
+ctrl/
+kucall/
+..
